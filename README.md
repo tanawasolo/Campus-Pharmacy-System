@@ -90,6 +90,8 @@ The window has five tabs: **Register Medicine**, **Receive Stock**, **Create Pre
 
 ```
 python -m unittest discover
+
+Expected result: Ran 74 tests ... OK
 ```
 
 Add `-v` to see every test name. The tests use an in-memory database, so they never touch `pharmacy.db`.
