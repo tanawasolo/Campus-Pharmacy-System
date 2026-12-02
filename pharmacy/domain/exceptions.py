@@ -44,8 +44,9 @@ class InvalidPriceError(PharmacyError):
 class InvalidReorderLevelError(PharmacyError):
     def __init__(self, level: object) -> None:
         super().__init__(
-            f"Invalid reorder level: {level!r}. "
-        )
+    f"Invalid reorder level: {level!r}. "
+    "Must be a whole number of 0 or more."
+)
 
 
 class InvalidQuantityError(PharmacyError):

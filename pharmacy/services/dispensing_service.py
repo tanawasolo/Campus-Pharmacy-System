@@ -37,8 +37,10 @@ class DispensingService:
             raise InvalidQuantityError(quantity, "stock receipt")
         if self.repo.get_medicine(medicine_code) is None:
             raise PharmacyError(f"Medicine {medicine_code} not found.")
+        if branch_id not in [b.id for b in self.repo.list_branches()]:
+            raise PharmacyError(f"Branch {branch_id} not found.")
         with self.repo.transaction():
-            self.repo.add_stock(branch_id, medicine_code, quantity)
+            self.repo.add_stock(branch_id, medicine_code, quantity)   
 
     def list_medicines(self):
         return self.repo.list_medicines()
