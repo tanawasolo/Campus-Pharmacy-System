@@ -1,0 +1,46 @@
+{
+	"folders": [
+		{
+			"path": "../Object Oriented Programming/campus pharmacy system"
+		},
+		{
+			"name": "Campus-Pharmacy-System",
+			"path": "../Object Oriented Programming/campus pharmacy system/Campus-Pharmacy-System"
+		}
+	],
+	"settings": {
+		"sqltools.connections": [
+			{
+				"mysqlOptions": {
+					"authProtocol": "default",
+					"enableSsl": "Disabled"
+				},
+				"ssh": "Disabled",
+				"previewLimit": 50,
+				"server": "localhost",
+				"port": 3306,
+				"driver": "MySQL",
+				"name": "gabzy.aj",
+				"group": "1",
+				"database": "gabzy.aj",
+				"username": "gabzy.aj"
+			},
+			{
+				"mysqlOptions": {
+					"authProtocol": "default",
+					"enableSsl": "Disabled"
+				},
+				"ssh": "Disabled",
+				"previewLimit": 50,
+				"server": "localhost",
+				"port": 3306,
+				"driver": "MySQL",
+				"name": "agaba",
+				"group": "2",
+				"database": "agaba",
+				"username": "agaba",
+				"password": ""
+			}
+		]
+	}
+}
